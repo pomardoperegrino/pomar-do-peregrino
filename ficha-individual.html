@@ -587,7 +587,7 @@ const fallback=document.getElementById('image-placeholder');const placeholderNam
 // Galeria educativa: duas categorias distintas, sem atribuir fotos não verificadas à muda.
  const gallery=document.createElement("section");gallery.className="botanical-gallery";gallery.setAttribute("aria-label","Planta e fruto");
  const heading=document.createElement("h3");heading.textContent="Conheça a planta e o fruto";gallery.append(heading);
- const intro=document.createElement("p");intro.textContent="Fotografias de referência não representam necessariamente a muda do pomar. A identificação e a cultivar podem estar em conferência.";gallery.append(intro);
+ const intro=document.createElement("p");intro.textContent="Fotografias de referência não representam necessariamente a muda do pomar. A identificação e a cultivar podem estar em conferência.";gallery.append(intro);const evolutionLink=document.createElement("a");evolutionLink.href="evolucao-do-pomar.html";evolutionLink.textContent="🌱 Acompanhe o crescimento das nossas plantas — Nosso Pomar em Evolução";gallery.append(evolutionLink);
  const grid=document.createElement("div");grid.className="botanical-gallery-grid";gallery.append(grid);
  const plantBox=document.createElement("div"),fruitBox=document.createElement("div");grid.append(plantBox,fruitBox);
  for(const [box,label] of [[plantBox,"🌿 Planta e folhagem"],[fruitBox,"🍎 Fruto ou estrutura reprodutiva"]]){const h=document.createElement("h4");h.textContent=label;box.append(h);}
