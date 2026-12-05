@@ -11,8 +11,14 @@
       "data": "2026-11-26",
       "titulo": "Os primeiros passos de um sonho",
       "etapa": "Crescimento",
-      "descricao": "Vista panorâmica do Pomar do Peregrino em sua fase inicial de desenvolvimento, com mudas jovens e tutores distribuídos pelo terreno. Registro fotográfico realizado em 26 de novembro de 2026. A fotografia está em preparação para publicação.",
-      "fotos": []
+      "descricao": "Vista panorâmica do Pomar do Peregrino em sua fase inicial de desenvolvimento, com mudas jovens e tutores distribuídos pelo terreno. Registro fotográfico realizado em 26 de novembro de 2026.",
+      "fotos": [
+        {
+          "src": "pomar-2026-11-26.webp",
+          "legenda": "Vista panorâmica do pomar — 26/11/2026",
+          "autor": "Acervo próprio do Pomar do Peregrino"
+        }
+      ]
     }
   ]
 }
