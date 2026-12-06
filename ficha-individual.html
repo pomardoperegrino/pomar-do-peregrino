@@ -675,6 +675,16 @@ const fallback=document.getElementById('image-placeholder');const placeholderNam
  reference(cap,"Fonte original","https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(ref.file.replace(/ /g,"_")));reference(cap,"Licença CC "+(lic.startsWith("by-sa")?"BY-SA 4.0":"BY 3.0"),"https://creativecommons.org/licenses/"+lic);
  fig.append(im,cap);plantBox.append(fig);im.onload=()=>{fig.hidden=false};im.onerror=()=>{fig.hidden=true};im.src="https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(ref.file.replace(/ /g,"_"))+"?width=850";
  }
+ for(const ref of [{"codes":["C08","C09","C10","C11","C12","C13","C14","C15"],"plant":"Starr 061223-2670 Citrus reticulata.jpg","fruit":"Starr 061105-1371 Citrus reticulata.jpg","desc":"Citrus reticulata — referência comparativa do grupo das tangerineiras; não identifica a cultivar nem confirma a espécie da muda (inclusive Satsuma)."},{"codes":["D09","D10","F09"],"plant":"Starr 000501-1304 Ficus carica.jpg","fruit":null,"desc":"Ficus carica — folhas da figueira, referência da espécie, não da cultivar."}]){
+ if(!ref.codes.includes(code))continue;
+ for(const [box,note,file] of [[plantBox,plantNote,ref.plant],[fruitBox,fruitNote,ref.fruit]]){
+ if(!file)continue;
+ const fig=document.createElement("figure"),im=document.createElement("img"),cap=document.createElement("figcaption");
+ fig.hidden=true;im.alt=ref.desc;im.loading="lazy";im.referrerPolicy="no-referrer";cap.textContent=ref.desc+" Forest & Kim Starr • CC BY 3.0. ";
+ reference(cap,"Fonte original","https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(file.replace(/ /g,"_")));reference(cap,"Licença","https://creativecommons.org/licenses/by/3.0/");
+ fig.append(im,cap);box.append(fig);im.onload=()=>{fig.hidden=false};im.onerror=()=>{fig.hidden=true};im.src="https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(file.replace(/ /g,"_"))+"?width=850";
+ }
+ }
  if(code==="I06"){
  addCuratedPhoto(plantBox,plantNote,"Jatropha Multifida.JPG","Pescov","3.0","Jatropha multifida no Jardim Botânico Nong Nooch — referência da planta, não da muda do pomar. Planta tóxica.");
  }
