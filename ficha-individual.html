@@ -657,6 +657,9 @@ const fallback=document.getElementById('image-placeholder');const placeholderNam
  fig.append(im,cap);box.append(fig);im.onload=()=>{note.hidden=true};im.onerror=()=>{fig.hidden=true};im.src="https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(file.replace(/ /g,"_"))+"?width=850";
  }
  }
+ if(["E10","E11"].includes(code)){
+ addCuratedPhoto(plantBox,plantNote,"Malus domestica (Apple) flowers 2.jpg","Relativity","4.0","Flores de macieira (Malus domestica) — referência educativa da espécie, não da cultivar Julieta ou Eva.");
+ }
  if(code==="I06"){
  addCuratedPhoto(plantBox,plantNote,"Jatropha Multifida.JPG","Pescov","3.0","Jatropha multifida no Jardim Botânico Nong Nooch — referência da planta, não da muda do pomar. Planta tóxica.");
  }
