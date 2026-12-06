@@ -29,7 +29,7 @@ button:disabled{opacity:.5;cursor:not-allowed}.secondary{background:#e2eee0;colo
 <div class="no-print"><a class="back secondary" href="index.html">← Página inicial</a><h1>🌳 QR Codes do Pomar</h1>
 <p>Etiquetas das árvores do Pomar do Peregrino • Acolhida Beija-Flor.</p>
 <p class="note">Cada QR Code abre diretamente a ficha individual da posição cadastrada. Confira os nomes antes de imprimir. Clique no nome de qualquer planta para testar sua ficha em uma nova aba, ou escaneie o QR Code com o celular.</p>
-<div class="toolbar">
+<section id="qr-oficial" class="toolbar"><div id="official-qr" style="padding:16px;background:white" role="img" aria-label="QR Code institucional"></div><div><h2>QR Code institucional</h2><p>Leve o Pomar com você! Acesso direto à página inicial.</p><button id="download-official" disabled>Baixar PNG</button><p id="official-status" role="status"></p></div></section><div class="toolbar">
 <label for="filter">Buscar nome ou código<input id="filter" type="search" placeholder="Ex.: H10 ou araçá"></label>
 <label for="line">Linha<select id="line"><option value="">Todas as linhas</option></select></label>
 <button id="print" disabled>🖨️ Imprimir etiquetas A4</button>
@@ -80,6 +80,7 @@ filter.addEventListener('input',render);line.addEventListener('change',render);
 document.getElementById('reset').addEventListener('click',()=>{filter.value='';line.value='';render()});
 print.addEventListener('click',()=>{if(!print.disabled)window.print()});
 render();
+if(typeof QRCode==='function'){const target=document.getElementById('official-qr');new QRCode(target,{text:'https://pomardoperegrino.github.io/pomar-do-peregrino/',width:660,height:660,colorDark:'#111111',colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.M});const canvas=target.querySelector('canvas');target.style.maxWidth='200px';target.querySelectorAll('canvas,img').forEach(el=>{el.style.width='160px';el.style.height='160px'});if(canvas){const btn=document.getElementById('download-official');btn.disabled=false;btn.addEventListener('click',()=>{const out=document.createElement('canvas');out.width=out.height=820;const ctx=out.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,820,820);ctx.drawImage(canvas,80,80);const a=document.createElement('a');a.href=out.toDataURL('image/png');a.download='qr-pomar-do-peregrino.png';a.click()})}}else{document.getElementById('official-status').textContent='Gerador indisponível; verifique a conexão.'}
 })();
 </script>
 </body></html>
