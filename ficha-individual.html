@@ -660,6 +660,13 @@ const fallback=document.getElementById('image-placeholder');const placeholderNam
  if(["E10","E11"].includes(code)){
  addCuratedPhoto(plantBox,plantNote,"Malus domestica (Apple) flowers 2.jpg","Relativity","4.0","Flores de macieira (Malus domestica) — referência educativa da espécie, não da cultivar Julieta ou Eva.");
  }
+ for(const ref of [{"codes":["B06","B07","B08","B09","B10","B11","B12","B13","B14","B15","B16","C17"],"file":"Starr 070112-3383 Citrus sinensis.jpg","author":"Forest & Kim Starr","license":"CC BY 3.0","url":"https://creativecommons.org/licenses/by/3.0/","desc":"Ramos, folhas e frutos de laranjeira (Citrus sinensis). Referência geral da espécie; não representa necessariamente a cultivar cadastrada."},{"codes":["G08","G09","G10","I07"],"file":"Pear Leaf.jpg","author":"Rabe!","license":"CC BY-SA 3.0","url":"https://creativecommons.org/licenses/by-sa/3.0/","desc":"Folha de Pyrus communis — referência comparativa de pereira; espécie e cultivar da muda a confirmar."}]){
+ if(!ref.codes.includes(code))continue;
+ const fig=document.createElement("figure"),im=document.createElement("img"),cap=document.createElement("figcaption");
+ im.alt=ref.desc;im.loading="lazy";im.referrerPolicy="no-referrer";cap.textContent=ref.desc+" "+ref.author+" • "+ref.license+". ";
+ reference(cap,"Fonte original","https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(ref.file.replace(/ /g,"_")));reference(cap,"Licença",ref.url);
+ fig.append(im,cap);plantBox.append(fig);im.onload=()=>{plantNote.hidden=true};im.onerror=()=>{fig.hidden=true};im.src="https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(ref.file.replace(/ /g,"_"))+"?width=850";
+ }
  if(code==="I06"){
  addCuratedPhoto(plantBox,plantNote,"Jatropha Multifida.JPG","Pescov","3.0","Jatropha multifida no Jardim Botânico Nong Nooch — referência da planta, não da muda do pomar. Planta tóxica.");
  }
