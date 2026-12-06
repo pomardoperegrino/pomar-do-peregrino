@@ -619,6 +619,16 @@ const fallback=document.getElementById('image-placeholder');const placeholderNam
  im.onerror=()=>{fig.hidden=true;note.hidden=false;};
  im.src="https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(file.replace(/ /g,"_"))+"?width=850";
  }
+ if(code==="D02"){
+ const fig=document.createElement("figure"),im=document.createElement("img"),cap=document.createElement("figcaption");
+ const file="Starr-140925-1995-Myrcianthes pungens-leaves-Pali o Waipio Huelo-Maui (24878935259).jpg";
+ im.alt="Folhas de Myrcianthes pungens (guabiju)";im.loading="lazy";im.referrerPolicy="no-referrer";
+ cap.textContent="Folhagem de guabiju — referência da espécie, não da muda D02. Forest & Kim Starr • CC BY 3.0 US. ";
+ reference(cap,"Fonte original","https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(file.replace(/ /g,"_")));
+ reference(cap,"Licença","https://creativecommons.org/licenses/by/3.0/us/");
+ fig.append(im,cap);plantBox.append(fig);im.onload=()=>{plantNote.hidden=true};im.onerror=()=>{fig.hidden=true};
+ im.src="https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(file.replace(/ /g,"_"))+"?width=850";
+ }
  if(code==="I06"){
  addCuratedPhoto(plantBox,plantNote,"Jatropha Multifida.JPG","Pescov","3.0","Jatropha multifida no Jardim Botânico Nong Nooch — referência da planta, não da muda do pomar. Planta tóxica.");
  }
