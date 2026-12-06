@@ -616,6 +616,9 @@ const fallback=document.getElementById('image-placeholder');const placeholderNam
  im.onerror=()=>{im.hidden=true;note.hidden=false;};
  im.src="https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(file.replace(/ /g,"_"))+"?width=850";
  }
+ if(code==="I06"){
+ addCuratedPhoto(plantBox,plantNote,"Jatropha Multifida.JPG","Pescov","3.0","Jatropha multifida no Jardim Botânico Nong Nooch — referência da planta, não da muda do pomar. Planta tóxica.");
+ }
  if(/^amora portuguesa$/i.test(f.nome)){
  const warning=document.createElement("p");warning.textContent="Exemplo comparativo de amoreira (Morus nigra). A identificação da muda como Morus ou Rubus ainda não foi confirmada. Não são fotografias da muda do pomar.";plantBox.append(warning);
  addCuratedPhoto(plantBox,plantNote,"Morus nigra - fruit and leaves.jpg","Juan Carlos Fonseca Mata","4.0","Ramos e folhagem de Morus nigra — referência comparativa");
