@@ -628,6 +628,12 @@ const fallback=document.getElementById('image-placeholder');const placeholderNam
  addStarr(plantBox,plantNote,"Starr 031002-0023 Psidium cattleianum.jpg","Porte e folhagem de Psidium cattleyanum, forma de frutos amarelos");
  addStarr(fruitBox,fruitNote,"Starr 031002-0006 Psidium cattleianum.jpg","Frutos amarelos de Psidium cattleyanum");
  }
+ if(code==="G02"){
+ existing.style.setProperty("display","none","important");status.style.setProperty("display","none","important");fruitNote.textContent="Fotografia específica pendente de identificação botânica da muda.";fruitImage.addEventListener("load",()=>{fruitNote.hidden=false});fruitNote.hidden=false;
+ plantNote.textContent="O nome ingá-chinelo é atribuído a Inga cinnamomea e Inga marginata em publicações da Embrapa. A espécie da muda G02 ainda precisa ser confirmada.";
+ reference(plantBox,"Referência Embrapa — Inga cinnamomea","https://www.infoteca.cnptia.embrapa.br/bitstream/doc/1139231/1/COMTEC340.pdf");
+ reference(fruitBox,"Referência Embrapa — Inga marginata","https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140788/1/Especies-Arboreas-Brasileiras-vol-2-Inga-Feijao.pdf");
+ }
  if(/^amora portuguesa$/i.test(f.nome)){
  const warning=document.createElement("p");warning.textContent="Exemplo comparativo de amoreira (Morus nigra). A identificação da muda como Morus ou Rubus ainda não foi confirmada. Não são fotografias da muda do pomar.";plantBox.append(warning);
  addCuratedPhoto(plantBox,plantNote,"Morus nigra - fruit and leaves.jpg","Juan Carlos Fonseca Mata","4.0","Ramos e folhagem de Morus nigra — referência comparativa");
