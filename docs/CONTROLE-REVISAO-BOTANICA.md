@@ -17,17 +17,17 @@ Inventário de 132 posições. Pendente significa que a validação individual a
 | B03 | Pitanga | A auditar | A auditar | A confirmar | Pendente |
 | B04 | Cortiça Crespa | A auditar | A auditar | A confirmar | Pendente |
 | B05 | Cortiça Lisa | A auditar | A auditar | A confirmar | Pendente |
-| B06 | Laranja Umbigo | A auditar | A auditar | A confirmar | Pendente |
-| B07 | Laranja Champagne | A auditar | A auditar | A confirmar | Pendente |
-| B08 | Laranja Champagne | A auditar | A auditar | A confirmar | Pendente |
-| B09 | Laranja Sanguínea | A auditar | A auditar | A confirmar | Pendente |
-| B10 | Laranja Sanguínea | A auditar | A auditar | A confirmar | Pendente |
-| B11 | Laranja Lima | A auditar | A auditar | A confirmar | Pendente |
-| B12 | Laranja Lima | A auditar | A auditar | A confirmar | Pendente |
-| B13 | Laranja Valência | A auditar | A auditar | A confirmar | Pendente |
-| B14 | Laranja Valência | A auditar | A auditar | A confirmar | Pendente |
-| B15 | Laranja Folha Murcha | A auditar | A auditar | A confirmar | Pendente |
-| B16 | Laranja Folha Murcha | A auditar | A auditar | A confirmar | Pendente |
+| B06 | Laranja Umbigo | Referência acrescentada; conferir visualmente | A auditar | A confirmar | Pendente |
+| B07 | Laranja Champagne | Referência acrescentada; conferir visualmente | A auditar | A confirmar | Pendente |
+| B08 | Laranja Champagne | Referência acrescentada; conferir visualmente | A auditar | A confirmar | Pendente |
+| B09 | Laranja Sanguínea | Referência acrescentada; conferir visualmente | A auditar | A confirmar | Pendente |
+| B10 | Laranja Sanguínea | Referência acrescentada; conferir visualmente | A auditar | A confirmar | Pendente |
+| B11 | Laranja Lima | Referência acrescentada; conferir visualmente | A auditar | A confirmar | Pendente |
+| B12 | Laranja Lima | Referência acrescentada; conferir visualmente | A auditar | A confirmar | Pendente |
+| B13 | Laranja Valência | Referência acrescentada; conferir visualmente | A auditar | A confirmar | Pendente |
+| B14 | Laranja Valência | Referência acrescentada; conferir visualmente | A auditar | A confirmar | Pendente |
+| B15 | Laranja Folha Murcha | Referência acrescentada; conferir visualmente | A auditar | A confirmar | Pendente |
+| B16 | Laranja Folha Murcha | Referência acrescentada; conferir visualmente | A auditar | A confirmar | Pendente |
 | B17 | Framboesa | A auditar | A auditar | A confirmar | Pendente |
 | B18 | Framboesa | A auditar | A auditar | A confirmar | Pendente |
 | B19 | Ingá-anão | A auditar | A auditar | A confirmar | Pendente |
@@ -48,7 +48,7 @@ Inventário de 132 posições. Pendente significa que a validação individual a
 | C13 | Tangerina Montenegrina | A auditar | A auditar | A confirmar | Pendente |
 | C14 | Tangerina Ponkan | A auditar | A auditar | A confirmar | Pendente |
 | C15 | Tangerina Ponkan | A auditar | A auditar | A confirmar | Pendente |
-| C17 | Laranja Açúcar | A auditar | A auditar | A confirmar | Pendente |
+| C17 | Laranja Açúcar | Referência acrescentada; conferir visualmente | A auditar | A confirmar | Pendente |
 | C18 | Fisális | Referência acrescentada; conferir | Referência acrescentada; conferir | A confirmar | Pendente |
 | C19 | Erva-mate | A auditar | A auditar | A confirmar | Pendente |
 | C20 | Cerejeira-do-rio-grande | A auditar | A auditar | A confirmar | Pendente |
@@ -112,9 +112,9 @@ Inventário de 132 posições. Pendente significa que a validação individual a
 | G05 | Nogueira-Pecã | A auditar | A auditar | A confirmar | Pendente |
 | G06 | Abacate Hass | A auditar | A auditar | A confirmar | Pendente |
 | G07 | Abacate Hass | A auditar | A auditar | A confirmar | Pendente |
-| G08 | Pera Abacaxi | A auditar | A auditar | A confirmar | Pendente |
-| G09 | Pera-d'água | A auditar | A auditar | A confirmar | Pendente |
-| G10 | Pera Pau | A auditar | A auditar | A confirmar | Pendente |
+| G08 | Pera Abacaxi | Referência acrescentada; conferir visualmente | A auditar | A confirmar | Pendente |
+| G09 | Pera-d'água | Referência acrescentada; conferir visualmente | A auditar | A confirmar | Pendente |
+| G10 | Pera Pau | Referência acrescentada; conferir visualmente | A auditar | A confirmar | Pendente |
 | G11 | Jabuticaba | A auditar | A auditar | A confirmar | Pendente |
 | G13 | Campari | A auditar | A auditar | A confirmar | Pendente |
 | G14 | Campari | A auditar | A auditar | A confirmar | Pendente |
@@ -132,7 +132,7 @@ Inventário de 132 posições. Pendente significa que a validação individual a
 | I04 | Mercúrio (Merthiolate) | A auditar | A auditar | A confirmar | Pendente |
 | I05 | Mercúrio (Merthiolate) | A auditar | A auditar | A confirmar | Pendente |
 | I06 | Mercúrio (Merthiolate) | A auditar | A auditar | A confirmar | Pendente |
-| I07 | Pera Branca | A auditar | A auditar | A confirmar | Pendente |
+| I07 | Pera Branca | Referência acrescentada; conferir visualmente | A auditar | A confirmar | Pendente |
 | I10 | Cipó-escada-de-macaco | A auditar | A auditar | A confirmar | Pendente |
 | I19 | Kiwi | A auditar | A auditar | A confirmar | Pendente |
 | I20 | Kiwi | A auditar | A auditar | A confirmar | Pendente |
