@@ -649,6 +649,14 @@ const fallback=document.getElementById('image-placeholder');const placeholderNam
  fig.append(im,cap);plantBox.append(fig);im.onload=()=>{plantNote.hidden=true};im.onerror=()=>{fig.hidden=true};
  im.src="https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(file.replace(/ /g,"_"))+"?width=850";
  }
+ if(["D05","D06","D07","D08","E05","E06","E07","E08","E09"].includes(code)){
+ for(const [box,note,file,desc] of [[plantBox,plantNote,"Starr-150317-0308-Prunus persica var persica-flowers and leaves-Waipoli Rd-Maui (25172101491).jpg","Flores e folhas de pessegueiro"],[fruitBox,fruitNote,"Starr-110705-4822-Prunus persica var persica-fruit and leaves-Waiale Gulch-Maui (25004532671).jpg","Frutos e folhas de pessegueiro"]]){
+ const fig=document.createElement("figure"),im=document.createElement("img"),cap=document.createElement("figcaption");
+ im.alt=desc;im.loading="lazy";im.referrerPolicy="no-referrer";cap.textContent=desc+" (Prunus persica) — referência da espécie, não da cultivar cadastrada. Forest & Kim Starr • CC BY 3.0 US. ";
+ reference(cap,"Fonte original","https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(file.replace(/ /g,"_")));reference(cap,"Licença","https://creativecommons.org/licenses/by/3.0/us/");
+ fig.append(im,cap);box.append(fig);im.onload=()=>{note.hidden=true};im.onerror=()=>{fig.hidden=true};im.src="https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(file.replace(/ /g,"_"))+"?width=850";
+ }
+ }
  if(code==="I06"){
  addCuratedPhoto(plantBox,plantNote,"Jatropha Multifida.JPG","Pescov","3.0","Jatropha multifida no Jardim Botânico Nong Nooch — referência da planta, não da muda do pomar. Planta tóxica.");
  }
