@@ -634,6 +634,12 @@ const fallback=document.getElementById('image-placeholder');const placeholderNam
  reference(plantBox,"Referência Embrapa — Inga cinnamomea","https://www.infoteca.cnptia.embrapa.br/bitstream/doc/1139231/1/COMTEC340.pdf");
  reference(fruitBox,"Referência Embrapa — Inga marginata","https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140788/1/Especies-Arboreas-Brasileiras-vol-2-Inga-Feijao.pdf");
  }
+ if(/^campari$/i.test(f.nome.trim())){
+ addCuratedPhoto(plantBox,plantNote,"Ceylon Gooseberries at FernandezFarm in Florida.jpg","DRSHAGGY151","4.0","Porte e folhagem de Dovyalis hebecarpa — referência comparativa; identificação da muda a confirmar.");
+ addCuratedPhoto(fruitBox,fruitNote,"Ceylon Gooseberries Fruits at FernandezFarm in Florida.jpg","DRSHAGGY151","4.0","Frutos de Dovyalis hebecarpa — referência comparativa; identificação da muda a confirmar.");
+ reference(plantBox,"Referência botânica — Horto Didático UFSC","https://hortodidatico.ufsc.br/campari/");
+ reference(plantBox,"Lista de espécies — Apremavi","https://apremavi.org.br/institucional/viveiro/lista-de-especies/");
+ }
  if(/^amora portuguesa$/i.test(f.nome)){
  const warning=document.createElement("p");warning.textContent="Exemplo comparativo de amoreira (Morus nigra). A identificação da muda como Morus ou Rubus ainda não foi confirmada. Não são fotografias da muda do pomar.";plantBox.append(warning);
  addCuratedPhoto(plantBox,plantNote,"Morus nigra - fruit and leaves.jpg","Juan Carlos Fonseca Mata","4.0","Ramos e folhagem de Morus nigra — referência comparativa");
