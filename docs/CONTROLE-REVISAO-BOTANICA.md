@@ -34,8 +34,8 @@ Inventário de 132 posições. Pendente significa que a validação individual a
 | B20 | Fisális | Referência acrescentada; conferir | Referência acrescentada; conferir | A confirmar | Pendente |
 | B21 | Cerejeira-do-rio-grande | A auditar | A auditar | A confirmar | Pendente |
 | C01 | Guabiroba-do-campo | A auditar | A auditar | A confirmar | Pendente |
-| C02 | Goiaba Amarela | A auditar | A auditar | A confirmar | Pendente |
-| C03 | Goiaba Amarela | A auditar | A auditar | A confirmar | Pendente |
+| C02 | Goiaba Amarela | Referência acrescentada; conferir | A auditar | A confirmar | Pendente |
+| C03 | Goiaba Amarela | Referência acrescentada; conferir | A auditar | A confirmar | Pendente |
 | C04 | Guabiroba Crespa | A auditar | A auditar | A confirmar | Pendente |
 | C05 | Guabiroba Crespa | A auditar | A auditar | A confirmar | Pendente |
 | C06 | Fortunella Xim Xim | A auditar | A auditar | A confirmar | Pendente |
@@ -69,8 +69,8 @@ Inventário de 132 posições. Pendente significa que a validação individual a
 | D14 | Caqui Kioto (Chocolate) | A auditar | A auditar | A confirmar | Pendente |
 | D15 | Caqui Fuyu | A auditar | A auditar | A confirmar | Pendente |
 | D16 | Uvaia | A auditar | A auditar | A confirmar | Pendente |
-| D17 | Goiaba Vermelha | A auditar | A auditar | A confirmar | Pendente |
-| D18 | Goiaba Vermelha | A auditar | A auditar | A confirmar | Pendente |
+| D17 | Goiaba Vermelha | Referência acrescentada; conferir | A auditar | A confirmar | Pendente |
+| D18 | Goiaba Vermelha | Referência acrescentada; conferir | A auditar | A confirmar | Pendente |
 | D19 | Baga de Macaco | A auditar | A auditar | A confirmar | Pendente |
 | D20 | Baga de Macaco | A auditar | A auditar | A confirmar | Pendente |
 | E01 | Falta identificar | A auditar | A auditar | Não identificada | Pendente |
