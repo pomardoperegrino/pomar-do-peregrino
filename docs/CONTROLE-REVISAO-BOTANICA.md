@@ -4,14 +4,14 @@ Inventário de 132 posições. Pendente significa que a validação individual a
 
 | Código | Planta | Planta/folhagem | Fruto/flor | Identidade da muda | Validação visual |
 |---|---|---|---|---|---|
-| A14 | Ingá-anão | A auditar | A auditar | A confirmar | Pendente |
+| A14 | Ingá-anão | Referência comparativa acrescentada; espécie e visual a conferir | A auditar | A confirmar | Pendente |
 | A15 | Cabeludinha | A auditar | A auditar | A confirmar | Pendente |
-| A16 | Ingá-anão | A auditar | A auditar | A confirmar | Pendente |
+| A16 | Ingá-anão | Referência comparativa acrescentada; espécie e visual a conferir | A auditar | A confirmar | Pendente |
 | A17 | Fisális | Referência acrescentada; conferir | Referência acrescentada; conferir | A confirmar | Pendente |
 | A18 | Cabeludinha | A auditar | A auditar | A confirmar | Pendente |
 | A19 | Mirtilo | A auditar | A auditar | A confirmar | Pendente |
 | A20 | Mirtilo | A auditar | A auditar | A confirmar | Pendente |
-| A21 | Ingá-anão | A auditar | A auditar | A confirmar | Pendente |
+| A21 | Ingá-anão | Referência comparativa acrescentada; espécie e visual a conferir | A auditar | A confirmar | Pendente |
 | B01 | Guabiroba-do-campo | A auditar | A auditar | A confirmar | Pendente |
 | B02 | Pitanga | A auditar | A auditar | A confirmar | Pendente |
 | B03 | Pitanga | A auditar | A auditar | A confirmar | Pendente |
@@ -30,7 +30,7 @@ Inventário de 132 posições. Pendente significa que a validação individual a
 | B16 | Laranja Folha Murcha | Referência acrescentada; conferir visualmente | A auditar | A confirmar | Pendente |
 | B17 | Framboesa | A auditar | A auditar | A confirmar | Pendente |
 | B18 | Framboesa | A auditar | A auditar | A confirmar | Pendente |
-| B19 | Ingá-anão | A auditar | A auditar | A confirmar | Pendente |
+| B19 | Ingá-anão | Referência comparativa acrescentada; espécie e visual a conferir | A auditar | A confirmar | Pendente |
 | B20 | Fisális | Referência acrescentada; conferir | Referência acrescentada; conferir | A confirmar | Pendente |
 | B21 | Cerejeira-do-rio-grande | A auditar | A auditar | A confirmar | Pendente |
 | C01 | Guabiroba-do-campo | A auditar | A auditar | A confirmar | Pendente |
@@ -63,11 +63,11 @@ Inventário de 132 posições. Pendente significa que a validação individual a
 | D08 | Pêssego Premier | Referência acrescentada; conferir | Referência acrescentada; conferir | A confirmar | Pendente |
 | D09 | Figo Roxo de Valinhos | A auditar | A auditar | A confirmar | Pendente |
 | D10 | Figo Roxo de Valinhos | A auditar | A auditar | A confirmar | Pendente |
-| D11 | Caqui Kioto (Chocolate) | A auditar | A auditar | A confirmar | Pendente |
-| D12 | Caqui Kioto (Chocolate) | A auditar | A auditar | A confirmar | Pendente |
-| D13 | Caqui Kioto (Chocolate) | A auditar | A auditar | A confirmar | Pendente |
-| D14 | Caqui Kioto (Chocolate) | A auditar | A auditar | A confirmar | Pendente |
-| D15 | Caqui Fuyu | A auditar | A auditar | A confirmar | Pendente |
+| D11 | Caqui Kioto (Chocolate) | Referência de árvore já existente no código; visual a conferir | A auditar | A confirmar | Pendente |
+| D12 | Caqui Kioto (Chocolate) | Referência de árvore já existente no código; visual a conferir | A auditar | A confirmar | Pendente |
+| D13 | Caqui Kioto (Chocolate) | Referência de árvore já existente no código; visual a conferir | A auditar | A confirmar | Pendente |
+| D14 | Caqui Kioto (Chocolate) | Referência de árvore já existente no código; visual a conferir | A auditar | A confirmar | Pendente |
+| D15 | Caqui Fuyu | Referência de árvore já existente no código; visual a conferir | A auditar | A confirmar | Pendente |
 | D16 | Uvaia | A auditar | A auditar | A confirmar | Pendente |
 | D17 | Goiaba Vermelha | Referência acrescentada; conferir | A auditar | A confirmar | Pendente |
 | D18 | Goiaba Vermelha | Referência acrescentada; conferir | A auditar | A confirmar | Pendente |
@@ -86,7 +86,7 @@ Inventário de 132 posições. Pendente significa que a validação individual a
 | E11 | Maçã Eva | Referência de flor acrescentada; conferir folhagem | A auditar | A confirmar | Pendente |
 | E12 | Limão Siciliano | A auditar | A auditar | A confirmar | Pendente |
 | E13 | Limão Tahiti | A auditar | A auditar | A confirmar | Pendente |
-| E15 | Caqui Fuyu | A auditar | A auditar | A confirmar | Pendente |
+| E15 | Caqui Fuyu | Referência de árvore já existente no código; visual a conferir | A auditar | A confirmar | Pendente |
 | E16 | Fisális | Referência acrescentada; conferir | Referência acrescentada; conferir | A confirmar | Pendente |
 | E17 | Amora Portuguesa | A auditar | A auditar | A confirmar | Pendente |
 | E18 | Amora Portuguesa | A auditar | A auditar | A confirmar | Pendente |
@@ -107,7 +107,7 @@ Inventário de 132 posições. Pendente significa que a validação individual a
 | F14 | Graviola | A auditar | A auditar | A confirmar | Pendente |
 | F15 | Cravo Louro | A auditar | A auditar | A confirmar | Pendente |
 | G01 | Café | A auditar | A auditar | A confirmar | Pendente |
-| G02 | Ingá-chinelo | A auditar | A auditar | A confirmar | Pendente |
+| G02 | Ingá-chinelo | Referência comparativa acrescentada; espécie e visual a conferir | A auditar | A confirmar | Pendente |
 | G04 | Nogueira-Pecã | A auditar | A auditar | A confirmar | Pendente |
 | G05 | Nogueira-Pecã | A auditar | A auditar | A confirmar | Pendente |
 | G06 | Abacate Hass | A auditar | A auditar | A confirmar | Pendente |
@@ -118,16 +118,16 @@ Inventário de 132 posições. Pendente significa que a validação individual a
 | G11 | Jabuticaba | A auditar | A auditar | A confirmar | Pendente |
 | G13 | Campari | A auditar | A auditar | A confirmar | Pendente |
 | G14 | Campari | A auditar | A auditar | A confirmar | Pendente |
-| H01 | Ingá-feijão | A auditar | A auditar | A confirmar | Pendente |
-| H02 | Ingá-feijão | A auditar | A auditar | A confirmar | Pendente |
-| H03 | Ingá-feijão | A auditar | A auditar | A confirmar | Pendente |
-| H04 | Ingá-banana | A auditar | A auditar | A confirmar | Pendente |
+| H01 | Ingá-feijão | Referência comparativa acrescentada; espécie e visual a conferir | A auditar | A confirmar | Pendente |
+| H02 | Ingá-feijão | Referência comparativa acrescentada; espécie e visual a conferir | A auditar | A confirmar | Pendente |
+| H03 | Ingá-feijão | Referência comparativa acrescentada; espécie e visual a conferir | A auditar | A confirmar | Pendente |
+| H04 | Ingá-banana | Referência comparativa acrescentada; espécie e visual a conferir | A auditar | A confirmar | Pendente |
 | H05 | Araçá-amarelo | A auditar | A auditar | A confirmar | Pendente |
 | H06 | Araçá-amarelo | A auditar | A auditar | A confirmar | Pendente |
-| H07 | Araçá-vermelho | A auditar | A auditar | A confirmar | Pendente |
-| H08 | Araçá-vermelho | A auditar | A auditar | A confirmar | Pendente |
-| H09 | Araçá-vermelho | A auditar | A auditar | A confirmar | Pendente |
-| H10 | Araçá-laranja | A auditar | A auditar | A confirmar | Pendente |
+| H07 | Araçá-vermelho | Referência comparativa acrescentada; espécie e visual a conferir | A auditar | A confirmar | Pendente |
+| H08 | Araçá-vermelho | Referência comparativa acrescentada; espécie e visual a conferir | A auditar | A confirmar | Pendente |
+| H09 | Araçá-vermelho | Referência comparativa acrescentada; espécie e visual a conferir | A auditar | A confirmar | Pendente |
+| H10 | Araçá-laranja | Referência comparativa acrescentada; espécie e visual a conferir | A auditar | A confirmar | Pendente |
 | I03 | Ingá-de-metro | A auditar | A auditar | A confirmar | Pendente |
 | I04 | Mercúrio (Merthiolate) | A auditar | A auditar | A confirmar | Pendente |
 | I05 | Mercúrio (Merthiolate) | A auditar | A auditar | A confirmar | Pendente |
