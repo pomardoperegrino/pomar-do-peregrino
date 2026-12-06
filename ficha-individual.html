@@ -613,7 +613,7 @@ const fallback=document.getElementById('image-placeholder');const placeholderNam
  reference(cap,"Fonte original",source);reference(cap,"Licença","https://creativecommons.org/licenses/by-sa/"+version+"/");
  fig.append(im,cap);box.append(fig);
  im.onload=()=>{note.hidden=true;if(box===fruitBox){existing.hidden=true;status.hidden=true;}};
- im.onerror=()=>{im.hidden=true;note.hidden=false;};
+ im.onerror=()=>{fig.hidden=true;note.hidden=false;};
  im.src="https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(file.replace(/ /g,"_"))+"?width=850";
  }
  if(code==="I06"){
