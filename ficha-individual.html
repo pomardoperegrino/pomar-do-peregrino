@@ -667,6 +667,14 @@ const fallback=document.getElementById('image-placeholder');const placeholderNam
  reference(cap,"Fonte original","https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(ref.file.replace(/ /g,"_")));reference(cap,"Licença",ref.url);
  fig.append(im,cap);plantBox.append(fig);im.onload=()=>{plantNote.hidden=true};im.onerror=()=>{fig.hidden=true};im.src="https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(ref.file.replace(/ /g,"_"))+"?width=850";
  }
+ for(const ref of [{"codes":["A14","A16","A21","B19","G02","H01","H02","H03","H04"],"file":"Inga edulis 09.jpg","author":"Burkhard Mücke","version":"4.0","desc":"Comparação educativa dentro do gênero Inga: folhas de Inga edulis. Não identifica a espécie desta muda."},{"codes":["H07","H08","H09","H10"],"file":"Starr 031002-0023 Psidium cattleianum.jpg","author":"Forest & Kim Starr","version":"3.0","desc":"Comparação de folhagem de Psidium cattleyanum, forma amarela. Não comprova a espécie ou a cor dos frutos desta muda."}]){
+ if(!ref.codes.includes(code))continue;
+ const fig=document.createElement("figure"),im=document.createElement("img"),cap=document.createElement("figcaption");
+ const lic=ref.author==="Forest & Kim Starr"?"by/3.0/":"by-sa/4.0/";
+ im.alt=ref.desc;im.loading="lazy";im.referrerPolicy="no-referrer";fig.hidden=true;cap.textContent=ref.desc+" "+ref.author+". ";
+ reference(cap,"Fonte original","https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(ref.file.replace(/ /g,"_")));reference(cap,"Licença CC "+(lic.startsWith("by-sa")?"BY-SA 4.0":"BY 3.0"),"https://creativecommons.org/licenses/"+lic);
+ fig.append(im,cap);plantBox.append(fig);im.onload=()=>{fig.hidden=false};im.onerror=()=>{fig.hidden=true};im.src="https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(ref.file.replace(/ /g,"_"))+"?width=850";
+ }
  if(code==="I06"){
  addCuratedPhoto(plantBox,plantNote,"Jatropha Multifida.JPG","Pescov","3.0","Jatropha multifida no Jardim Botânico Nong Nooch — referência da planta, não da muda do pomar. Planta tóxica.");
  }
