@@ -622,6 +622,12 @@ const fallback=document.getElementById('image-placeholder');const placeholderNam
  if(/^inga-de-metro$/i.test(f.nome.normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim())){
  addCuratedPhoto(plantBox,plantNote,"Inga edulis 09.jpg","Burkhard Mücke","4.0","Folhagem de Inga edulis — referência comparativa do grupo dos ingás; identificação da muda do pomar a confirmar.");
  }
+ if(/^araca[- ]amarelo$/i.test(f.nome.normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim())){
+ const addStarr=(box,note,file,description)=>{const fig=document.createElement("figure"),im=document.createElement("img"),cap=document.createElement("figcaption");im.alt=description;im.loading="lazy";im.referrerPolicy="no-referrer";cap.textContent=description+" — Forest & Kim Starr • CC BY 3.0. Referência botânica, não da muda do pomar. ";reference(cap,"Fonte original","https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(file.replace(/ /g,"_")));reference(cap,"Licença","https://creativecommons.org/licenses/by/3.0/");fig.append(im,cap);box.append(fig);im.onload=()=>{note.hidden=true};im.onerror=()=>{fig.hidden=true;note.hidden=false};im.src="https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(file.replace(/ /g,"_"))+"?width=850";};
+ existing.style.setProperty("display","none","important");status.style.setProperty("display","none","important");fruitImage.addEventListener("load",()=>{if(!fruitBox.querySelector("figure:not(#photo-panel) img")?.naturalWidth)fruitNote.hidden=false});fruitNote.hidden=false;
+ addStarr(plantBox,plantNote,"Starr 031002-0023 Psidium cattleianum.jpg","Porte e folhagem de Psidium cattleyanum, forma de frutos amarelos");
+ addStarr(fruitBox,fruitNote,"Starr 031002-0006 Psidium cattleianum.jpg","Frutos amarelos de Psidium cattleyanum");
+ }
  if(/^amora portuguesa$/i.test(f.nome)){
  const warning=document.createElement("p");warning.textContent="Exemplo comparativo de amoreira (Morus nigra). A identificação da muda como Morus ou Rubus ainda não foi confirmada. Não são fotografias da muda do pomar.";plantBox.append(warning);
  addCuratedPhoto(plantBox,plantNote,"Morus nigra - fruit and leaves.jpg","Juan Carlos Fonseca Mata","4.0","Ramos e folhagem de Morus nigra — referência comparativa");
