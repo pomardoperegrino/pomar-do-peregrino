@@ -82,8 +82,8 @@ Inventário de 132 posições. Pendente significa que a validação individual a
 | E07 | Pêssego Douradão | Referência acrescentada; conferir | Referência acrescentada; conferir | A confirmar | Pendente |
 | E08 | Pêssego Douradão | Referência acrescentada; conferir | Referência acrescentada; conferir | A confirmar | Pendente |
 | E09 | Pêssego Comum | Referência acrescentada; conferir | Referência acrescentada; conferir | A confirmar | Pendente |
-| E10 | Maçã Julieta | A auditar | A auditar | A confirmar | Pendente |
-| E11 | Maçã Eva | A auditar | A auditar | A confirmar | Pendente |
+| E10 | Maçã Julieta | Referência de flor acrescentada; conferir folhagem | A auditar | A confirmar | Pendente |
+| E11 | Maçã Eva | Referência de flor acrescentada; conferir folhagem | A auditar | A confirmar | Pendente |
 | E12 | Limão Siciliano | A auditar | A auditar | A confirmar | Pendente |
 | E13 | Limão Tahiti | A auditar | A auditar | A confirmar | Pendente |
 | E15 | Caqui Fuyu | A auditar | A auditar | A confirmar | Pendente |
