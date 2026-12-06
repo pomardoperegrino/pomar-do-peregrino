@@ -629,6 +629,16 @@ const fallback=document.getElementById('image-placeholder');const placeholderNam
  fig.append(im,cap);plantBox.append(fig);im.onload=()=>{plantNote.hidden=true};im.onerror=()=>{fig.hidden=true};
  im.src="https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(file.replace(/ /g,"_"))+"?width=850";
  }
+ if(code==="D01"){
+ const fig=document.createElement("figure"),im=document.createElement("img"),cap=document.createElement("figcaption");
+ const file="Starr 071024-0448 Eugenia brasiliensis.jpg";
+ im.alt="Folhas de Eugenia brasiliensis (grumixama)";im.loading="lazy";im.referrerPolicy="no-referrer";
+ cap.textContent="Folhagem de grumixama — referência da espécie, não da muda D01. Forest & Kim Starr • CC BY 3.0. ";
+ reference(cap,"Fonte original","https://commons.wikimedia.org/wiki/File:Starr_071024-0448_Eugenia_brasiliensis.jpg");
+ reference(cap,"Licença","https://creativecommons.org/licenses/by/3.0/");
+ fig.append(im,cap);plantBox.append(fig);im.onload=()=>{plantNote.hidden=true};im.onerror=()=>{fig.hidden=true};
+ im.src="https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(file.replace(/ /g,"_"))+"?width=850";
+ }
  if(code==="I06"){
  addCuratedPhoto(plantBox,plantNote,"Jatropha Multifida.JPG","Pescov","3.0","Jatropha multifida no Jardim Botânico Nong Nooch — referência da planta, não da muda do pomar. Planta tóxica.");
  }
