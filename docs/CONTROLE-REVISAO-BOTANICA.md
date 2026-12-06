@@ -57,10 +57,10 @@ Inventário de 132 posições. Pendente significa que a validação individual a
 | D02 | Guabiju | Referência acrescentada; conferir | A auditar | A confirmar | Pendente |
 | D03 | Guaçatonga | A auditar | A auditar | A confirmar | Pendente |
 | D04 | Ameixa Coração de Boi | A auditar | A auditar | A confirmar | Pendente |
-| D05 | Pêssego Delicioso | A auditar | A auditar | A confirmar | Pendente |
-| D06 | Pêssego Delicioso | A auditar | A auditar | A confirmar | Pendente |
-| D07 | Pêssego Premier | A auditar | A auditar | A confirmar | Pendente |
-| D08 | Pêssego Premier | A auditar | A auditar | A confirmar | Pendente |
+| D05 | Pêssego Delicioso | Referência acrescentada; conferir | Referência acrescentada; conferir | A confirmar | Pendente |
+| D06 | Pêssego Delicioso | Referência acrescentada; conferir | Referência acrescentada; conferir | A confirmar | Pendente |
+| D07 | Pêssego Premier | Referência acrescentada; conferir | Referência acrescentada; conferir | A confirmar | Pendente |
+| D08 | Pêssego Premier | Referência acrescentada; conferir | Referência acrescentada; conferir | A confirmar | Pendente |
 | D09 | Figo Roxo de Valinhos | A auditar | A auditar | A confirmar | Pendente |
 | D10 | Figo Roxo de Valinhos | A auditar | A auditar | A confirmar | Pendente |
 | D11 | Caqui Kioto (Chocolate) | A auditar | A auditar | A confirmar | Pendente |
@@ -77,11 +77,11 @@ Inventário de 132 posições. Pendente significa que a validação individual a
 | E02 | Falta identificar | A auditar | A auditar | Não identificada | Pendente |
 | E03 | Falta identificar | A auditar | A auditar | Não identificada | Pendente |
 | E04 | Lichia | A auditar | A auditar | A confirmar | Pendente |
-| E05 | Pêssego Ouro Mel | A auditar | A auditar | A confirmar | Pendente |
-| E06 | Pêssego Ouro Mel | A auditar | A auditar | A confirmar | Pendente |
-| E07 | Pêssego Douradão | A auditar | A auditar | A confirmar | Pendente |
-| E08 | Pêssego Douradão | A auditar | A auditar | A confirmar | Pendente |
-| E09 | Pêssego Comum | A auditar | A auditar | A confirmar | Pendente |
+| E05 | Pêssego Ouro Mel | Referência acrescentada; conferir | Referência acrescentada; conferir | A confirmar | Pendente |
+| E06 | Pêssego Ouro Mel | Referência acrescentada; conferir | Referência acrescentada; conferir | A confirmar | Pendente |
+| E07 | Pêssego Douradão | Referência acrescentada; conferir | Referência acrescentada; conferir | A confirmar | Pendente |
+| E08 | Pêssego Douradão | Referência acrescentada; conferir | Referência acrescentada; conferir | A confirmar | Pendente |
+| E09 | Pêssego Comum | Referência acrescentada; conferir | Referência acrescentada; conferir | A confirmar | Pendente |
 | E10 | Maçã Julieta | A auditar | A auditar | A confirmar | Pendente |
 | E11 | Maçã Eva | A auditar | A auditar | A confirmar | Pendente |
 | E12 | Limão Siciliano | A auditar | A auditar | A confirmar | Pendente |
