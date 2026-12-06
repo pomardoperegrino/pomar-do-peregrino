@@ -40,14 +40,14 @@ Inventário de 132 posições. Pendente significa que a validação individual a
 | C05 | Guabiroba Crespa | A auditar | A auditar | A confirmar | Pendente |
 | C06 | Fortunella Xim Xim | A auditar | A auditar | A confirmar | Pendente |
 | C07 | Fortunella Xim Xim | A auditar | A auditar | A confirmar | Pendente |
-| C08 | Tangerina Mexerica | A auditar | A auditar | A confirmar | Pendente |
-| C09 | Tangerina Mexerica | A auditar | A auditar | A confirmar | Pendente |
-| C10 | Tangerina Satsuma Okitsu | A auditar | A auditar | A confirmar | Pendente |
-| C11 | Tangerina Satsuma Okitsu | A auditar | A auditar | A confirmar | Pendente |
-| C12 | Tangerina Montenegrina | A auditar | A auditar | A confirmar | Pendente |
-| C13 | Tangerina Montenegrina | A auditar | A auditar | A confirmar | Pendente |
-| C14 | Tangerina Ponkan | A auditar | A auditar | A confirmar | Pendente |
-| C15 | Tangerina Ponkan | A auditar | A auditar | A confirmar | Pendente |
+| C08 | Tangerina Mexerica | Referência acrescentada; fonte e licença conferidas; visual pendente | Referência acrescentada; fonte e licença conferidas; visual pendente | A confirmar | Pendente |
+| C09 | Tangerina Mexerica | Referência acrescentada; fonte e licença conferidas; visual pendente | Referência acrescentada; fonte e licença conferidas; visual pendente | A confirmar | Pendente |
+| C10 | Tangerina Satsuma Okitsu | Referência acrescentada; fonte e licença conferidas; visual pendente | Referência acrescentada; fonte e licença conferidas; visual pendente | A confirmar | Pendente |
+| C11 | Tangerina Satsuma Okitsu | Referência acrescentada; fonte e licença conferidas; visual pendente | Referência acrescentada; fonte e licença conferidas; visual pendente | A confirmar | Pendente |
+| C12 | Tangerina Montenegrina | Referência acrescentada; fonte e licença conferidas; visual pendente | Referência acrescentada; fonte e licença conferidas; visual pendente | A confirmar | Pendente |
+| C13 | Tangerina Montenegrina | Referência acrescentada; fonte e licença conferidas; visual pendente | Referência acrescentada; fonte e licença conferidas; visual pendente | A confirmar | Pendente |
+| C14 | Tangerina Ponkan | Referência acrescentada; fonte e licença conferidas; visual pendente | Referência acrescentada; fonte e licença conferidas; visual pendente | A confirmar | Pendente |
+| C15 | Tangerina Ponkan | Referência acrescentada; fonte e licença conferidas; visual pendente | Referência acrescentada; fonte e licença conferidas; visual pendente | A confirmar | Pendente |
 | C17 | Laranja Açúcar | Referência acrescentada; conferir visualmente | A auditar | A confirmar | Pendente |
 | C18 | Fisális | Referência acrescentada; conferir | Referência acrescentada; conferir | A confirmar | Pendente |
 | C19 | Erva-mate | A auditar | A auditar | A confirmar | Pendente |
@@ -61,8 +61,8 @@ Inventário de 132 posições. Pendente significa que a validação individual a
 | D06 | Pêssego Delicioso | Referência acrescentada; conferir | Referência acrescentada; conferir | A confirmar | Pendente |
 | D07 | Pêssego Premier | Referência acrescentada; conferir | Referência acrescentada; conferir | A confirmar | Pendente |
 | D08 | Pêssego Premier | Referência acrescentada; conferir | Referência acrescentada; conferir | A confirmar | Pendente |
-| D09 | Figo Roxo de Valinhos | A auditar | A auditar | A confirmar | Pendente |
-| D10 | Figo Roxo de Valinhos | A auditar | A auditar | A confirmar | Pendente |
+| D09 | Figo Roxo de Valinhos | Referência acrescentada; fonte e licença conferidas; visual pendente | A auditar | A confirmar | Pendente |
+| D10 | Figo Roxo de Valinhos | Referência acrescentada; fonte e licença conferidas; visual pendente | A auditar | A confirmar | Pendente |
 | D11 | Caqui Kioto (Chocolate) | Referência de árvore já existente no código; visual a conferir | A auditar | A confirmar | Pendente |
 | D12 | Caqui Kioto (Chocolate) | Referência de árvore já existente no código; visual a conferir | A auditar | A confirmar | Pendente |
 | D13 | Caqui Kioto (Chocolate) | Referência de árvore já existente no código; visual a conferir | A auditar | A confirmar | Pendente |
@@ -99,7 +99,7 @@ Inventário de 132 posições. Pendente significa que a validação individual a
 | F06 | Ameixa Roxa Comum | A auditar | A auditar | A confirmar | Pendente |
 | F07 | Ameixa Amarela | A auditar | A auditar | A confirmar | Pendente |
 | F08 | Ameixa Amarela | A auditar | A auditar | A confirmar | Pendente |
-| F09 | Figo Branco | A auditar | A auditar | A confirmar | Pendente |
+| F09 | Figo Branco | Referência acrescentada; fonte e licença conferidas; visual pendente | A auditar | A confirmar | Pendente |
 | F10 | Limão Siciliano | A auditar | A auditar | A confirmar | Pendente |
 | F11 | Jabuticaba | A auditar | A auditar | A confirmar | Pendente |
 | F12 | Jabuticaba | A auditar | A auditar | A confirmar | Pendente |
