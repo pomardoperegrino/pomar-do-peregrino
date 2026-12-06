@@ -637,6 +637,10 @@ const fallback=document.getElementById('image-placeholder');const placeholderNam
  if(/^graviola$/i.test(f.nome.trim())){
  addCuratedPhoto(plantBox,plantNote,"Annona muricata soursop plant.jpg","Vijayanrajapuram","4.0","Planta e folhagem de Annona muricata (graviola). Fotografia de referência da espécie, não da muda do pomar.");
  }
+ if(/^fisalis$/i.test(f.nome.normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim())){
+ addCuratedPhoto(plantBox,plantNote,"Physalis, lat. Physalis peruviana, Pflanze, Frucht.jpg","Plenuska","4.0","Physalis peruviana — folhas, flor e frutos em desenvolvimento; referência educativa, identificação da muda a confirmar.");
+ addCuratedPhoto(fruitBox,fruitNote,"Physalis peruviana fruits close-up.jpg","Ivar Leidus","4.0","Physalis peruviana — frutos maduros; fotografia de referência com empilhamento de foco, não da muda do pomar.");
+ }
  if(/^campari$/i.test(f.nome.trim())){
  addCuratedPhoto(plantBox,plantNote,"Ceylon Gooseberries at FernandezFarm in Florida.jpg","DRSHAGGY151","4.0","Porte e folhagem de Dovyalis hebecarpa — referência comparativa; identificação da muda a confirmar.");
  addCuratedPhoto(fruitBox,fruitNote,"Ceylon Gooseberries Fruits at FernandezFarm in Florida.jpg","DRSHAGGY151","4.0","Frutos de Dovyalis hebecarpa — referência comparativa; identificação da muda a confirmar.");
