@@ -639,6 +639,16 @@ const fallback=document.getElementById('image-placeholder');const placeholderNam
  fig.append(im,cap);plantBox.append(fig);im.onload=()=>{plantNote.hidden=true};im.onerror=()=>{fig.hidden=true};
  im.src="https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(file.replace(/ /g,"_"))+"?width=850";
  }
+ if(["C02","C03","D17","D18"].includes(code)){
+ const fig=document.createElement("figure"),im=document.createElement("img"),cap=document.createElement("figcaption");
+ const file="Starr 080103-1436 Psidium guajava.jpg";
+ im.alt="Folhagem de Psidium guajava";im.loading="lazy";im.referrerPolicy="no-referrer";
+ cap.textContent="Goiabeira (Psidium guajava) — referência da espécie, sem confirmação da variedade ou da muda. Forest & Kim Starr • CC BY 3.0. ";
+ reference(cap,"Fonte original","https://commons.wikimedia.org/wiki/File:Starr_080103-1436_Psidium_guajava.jpg");
+ reference(cap,"Licença","https://creativecommons.org/licenses/by/3.0/");
+ fig.append(im,cap);plantBox.append(fig);im.onload=()=>{plantNote.hidden=true};im.onerror=()=>{fig.hidden=true};
+ im.src="https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(file.replace(/ /g,"_"))+"?width=850";
+ }
  if(code==="I06"){
  addCuratedPhoto(plantBox,plantNote,"Jatropha Multifida.JPG","Pescov","3.0","Jatropha multifida no Jardim Botânico Nong Nooch — referência da planta, não da muda do pomar. Planta tóxica.");
  }
