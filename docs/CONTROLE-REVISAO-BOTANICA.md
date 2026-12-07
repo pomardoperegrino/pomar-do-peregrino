@@ -136,3 +136,11 @@ Inventário de 132 posições. Pendente significa que a validação individual a
 | I10 | Cipó-escada-de-macaco | A auditar | A auditar | A confirmar | Pendente |
 | I19 | Kiwi | A auditar | A auditar | A confirmar | Pendente |
 | I20 | Kiwi | A auditar | A auditar | A confirmar | Pendente |
+
+
+## Conferência cadastral — 06/12/2026
+
+- Banco `dados-plantas.js`: 132 registros e 132 códigos distintos.
+- E01, E02 e E03 continuam sem identificação; não atribuir espécie ou fotografia de referência até confirmação.
+- E12 e F10 (Limão Siciliano) e E13 (Limão Tahiti): o código de busca contém referências taxonômicas distintas (`Citrus limon` e `Citrus latifolia`), mas isso não confirma a identidade das mudas nem a cultivar. Priorizar conferência documental e imagens com licença e autoria verificadas.
+- Nenhuma fotografia nova foi aprovada nesta rodada. A validação visual individual permanece pendente.
