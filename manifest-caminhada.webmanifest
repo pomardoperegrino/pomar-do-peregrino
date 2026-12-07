@@ -1,7 +1,7 @@
 {
   "id": "./modo-caminhada.html",
   "name": "Pomar do Peregrino — Modo Caminhada",
-  "short_name": "Peregrino",
+  "short_name": "Caminhada",
   "start_url": "./modo-caminhada.html",
   "scope": "./",
   "display": "standalone",
@@ -9,7 +9,7 @@
   "theme_color": "#20563b",
   "icons": [
     {
-      "src": "peregrino-icon.svg",
+      "src": "caminhada-icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
