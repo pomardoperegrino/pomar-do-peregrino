@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Pomar do Peregrino",
+  "short_name": "Pomar",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f8f3",
+  "theme_color": "#20563b",
+  "icons": [
+    {
+      "src": "peregrino-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
