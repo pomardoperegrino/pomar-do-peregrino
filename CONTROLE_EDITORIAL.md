@@ -14,3 +14,7 @@ Registro de pendências, não certificação. Não inserir dados pessoais, contr
 | Referências sanitárias | Links existentes | Conferir vigência e aplicabilidade local | Alta |
 
 Para cada imagem, manter registro privado com caminho do arquivo, URL de origem, autor, licença, autorização, data e situação. Não presumir autorização por ausência de reclamação. Revisar antes de republicar.
+
+## Auditoria multidisciplinar — 08/12/2026
+
+Correções registradas: sitemap, avisos de backup do diário, privacidade de doadores, localização e cartão de emergência, alerta de conteúdo offline e versão v16 do cache. Testes reais de publicação, navegação, acessibilidade WCAG, QR codes, links, GPS, backup/restauração e offline ainda pendentes. Não declarar conformidade jurídica integral. Confirmar responsável pelo tratamento, bases legais, retenção, configurações do Forms, autorizações e licenças individuais, fontes botânicas e contatos de emergência. Não apagar dados nem alterar identificação das mudas sem validação.
