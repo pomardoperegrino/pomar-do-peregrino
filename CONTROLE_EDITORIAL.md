@@ -18,3 +18,6 @@ Para cada imagem, manter registro privado com caminho do arquivo, URL de origem,
 ## Auditoria multidisciplinar — 08/12/2026
 
 Correções registradas: sitemap, avisos de backup do diário, privacidade de doadores, localização e cartão de emergência, alerta de conteúdo offline e versão v16 do cache. Testes reais de publicação, navegação, acessibilidade WCAG, QR codes, links, GPS, backup/restauração e offline ainda pendentes. Não declarar conformidade jurídica integral. Confirmar responsável pelo tratamento, bases legais, retenção, configurações do Forms, autorizações e licenças individuais, fontes botânicas e contatos de emergência. Não apagar dados nem alterar identificação das mudas sem validação.
+
+### Reconhecimento dos doadores — esclarecimento dos responsáveis
+Segundo relato recebido, as doações foram voluntárias e Seu Pedro comunicou via WhatsApp a identificação dos doadores nas mudas como agradecimento. Preservar conversas privadamente; confirmar alcance da concordância quanto à divulgação digital. Texto de reconhecimento aprovado e publicado no código de doadores.html. Atender solicitações de retirada em todas as páginas e cadastros públicos pertinentes, preservando registros privados apenas quando necessário e lícito. Nenhuma conversa privada deve ser publicada no repositório.
