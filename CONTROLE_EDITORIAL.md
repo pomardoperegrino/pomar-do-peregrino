@@ -21,3 +21,6 @@ Correções registradas: sitemap, avisos de backup do diário, privacidade de do
 
 ### Reconhecimento dos doadores — esclarecimento dos responsáveis
 Segundo relato recebido, as doações foram voluntárias e Seu Pedro comunicou via WhatsApp a identificação dos doadores nas mudas como agradecimento. Preservar conversas privadamente; confirmar alcance da concordância quanto à divulgação digital. Texto de reconhecimento aprovado e publicado no código de doadores.html. Atender solicitações de retirada em todas as páginas e cadastros públicos pertinentes, preservando registros privados apenas quando necessário e lícito. Nenhuma conversa privada deve ser publicada no repositório.
+
+### O Pomar no Caminho do Louvor
+Mapa esquemático SVG de elaboração própria, sem escala, sem reprodução de imagem ou geometria oficial. Curvas, pontos e bifurcação simbólicos. Referência externa à Associação e coordenadas da Acolhida já cadastradas. Validar links, localização e publicação; não utilizar como navegação nem declarar parceria. Tradução integral pendente.
