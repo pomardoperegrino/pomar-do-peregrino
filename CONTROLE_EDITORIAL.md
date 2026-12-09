@@ -24,3 +24,7 @@ Segundo relato recebido, as doações foram voluntárias e Seu Pedro comunicou v
 
 ### O Pomar no Caminho do Louvor
 Mapa esquemático SVG de elaboração própria, sem escala, sem reprodução de imagem ou geometria oficial. Curvas, pontos e bifurcação simbólicos. Referência externa à Associação e coordenadas da Acolhida já cadastradas. Validar links, localização e publicação; não utilizar como navegação nem declarar parceria. Tradução integral pendente.
+
+## Consolidação — 09/12/2026
+
+Endereço Alto Rio Areias corrigido na página das rotas. Contorno autoral inspirado na cebola e no rosário; seis círculos presentes no SVG, exibição final a conferir. Inspeção estática de referências locais em oito páginas HTML sem arquivos ausentes detectados; não equivale a teste HTTP ou funcional. Sitemap com 21 URLs; cache v17 com oito páginas HTML. Cadastro com 132 posições a conferir fisicamente. Diário possui exportação JSON e restauração com confirmação; testar com registros fictícios em perfil separado, sem substituir dados reais. Prioridades: validação botânica e licenças, contatos oficiais, teste offline e GPS em celular, acessibilidade por teclado e leitor de tela, traduções e indexação. Não declarar testes concluídos sem evidência.
