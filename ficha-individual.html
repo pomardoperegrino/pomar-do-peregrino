@@ -619,6 +619,10 @@ const fallback=document.getElementById('image-placeholder');const placeholderNam
  im.onerror=()=>{fig.hidden=true;note.hidden=false;};
  im.src="https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(file.replace(/ /g,"_"))+"?width=850";
  }
+ if(["D09","D10"].includes(code)){
+ addCuratedPhoto(plantBox,plantNote,"Fig Tree leaves (Ficus carica).jpg","Matthew T Rader (matthewtrader.com)","4.0","Folhagem de figueira (Ficus carica) — referência da espécie, sem confirmação da cultivar Roxo de Valinhos");
+ addCuratedPhoto(fruitBox,fruitNote,"Common fig (Ficus carica), leaves and fruits.jpg","Daniel Capilla","4.0","Figos na planta (Ficus carica) — referência da espécie, não da cultivar ou muda do pomar");
+ }
  if(code==="D02"){
  const fig=document.createElement("figure"),im=document.createElement("img"),cap=document.createElement("figcaption");
  const file="Starr-140925-1995-Myrcianthes pungens-leaves-Pali o Waipio Huelo-Maui (24878935259).jpg";
