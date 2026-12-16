@@ -594,7 +594,7 @@ const fallback=document.getElementById('image-placeholder');const placeholderNam
  const grid=document.createElement("div");grid.className="botanical-gallery-grid";gallery.append(grid);
  const plantBox=document.createElement("div"),fruitBox=document.createElement("div");grid.append(plantBox,fruitBox);
  for(const [box,label] of [[plantBox,"🌿 Planta e folhagem"],[fruitBox,"🍎 Fruto ou estrutura reprodutiva"]]){const h=document.createElement("h4");h.textContent=label;box.append(h);}
- const plantNote=document.createElement("p");plantNote.textContent="Fotografia da planta pendente de seleção e conferência de autoria e licença.";plantBox.append(plantNote);
+ const plantNote=document.createElement("p");plantNote.textContent="Fotografia da planta em revisão. A imagem será disponibilizada após conferência da espécie, autoria e licença.";plantBox.append(plantNote);
  const fruitNote=document.createElement("p");fruitNote.textContent="Fotografia do fruto pendente de conferência.";fruitBox.append(fruitNote);
  const existing=document.getElementById("photo-panel"),status=document.getElementById("photo-status"),placeholder=document.getElementById("image-placeholder");
  placeholder.before(gallery);fruitBox.append(existing,status);
@@ -616,7 +616,7 @@ const fallback=document.getElementById('image-placeholder');const placeholderNam
  reference(cap,"Fonte original",source);reference(cap,"Licença","https://creativecommons.org/licenses/by-sa/"+version+"/");
  fig.append(im,cap);box.append(fig);
  im.onload=()=>{note.hidden=true;if(box===fruitBox){existing.hidden=true;status.hidden=true;}};
- im.onerror=()=>{fig.hidden=true;note.hidden=false;};
+ im.onerror=()=>{fig.hidden=true;note.hidden=false;reference(note,"Consultar fotografia na fonte original",source);};
  im.src="https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(file.replace(/ /g,"_"))+"?width=850";
  }
  if(["D09","D10"].includes(code)){
