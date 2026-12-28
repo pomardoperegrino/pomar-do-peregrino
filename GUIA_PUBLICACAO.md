@@ -51,3 +51,5 @@ Se o botão de salvar não aparecer ou houver restrições de acesso, confira as
 - Manter o mesmo versionamento de menu em todas as páginas que o utilizam. Testar o SOS interno do Amigo do Peregrino, foco de retorno no celular e teclado, contraste e ampliação de 200%.
 - Quando a identificação botânica for pendente, destacar que referências de comestibilidade não autorizam o consumo de qualquer parte da muda. Documentar a confirmação por profissional habilitado.
 - Confirmar a coleta de e-mail e os requisitos de autenticação do formulário antes de anunciar anonimato. Verificar as condições e valores vigentes das acolhidas, especialmente a cada mudança de ano.
+
+- Registro de 28/12/2026: pesquisa de avaliação conferida no Google Forms — não coletar e-mails, limite de uma resposta desativado, qualquer pessoa com o link pode participar. Nenhuma resposta enviada, nem configuração modificada. Revalidar periodicamente.

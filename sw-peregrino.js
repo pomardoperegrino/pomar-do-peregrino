@@ -2,7 +2,7 @@
  * A instalação é atômica: qualquer falha impede a ativação da nova versão.
  * Não apagar o cache anterior até confirmar todos os itens da nova versão.
  */
-const CACHE = 'peregrino-guia-v24';
+const CACHE = 'peregrino-guia-v25';
 const REQUIRED = [
   "index.html",
   "portal-offline.html",
