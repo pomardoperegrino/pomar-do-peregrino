@@ -1,1 +1,102 @@
-const CACHE='peregrino-guia-v23';const assets=['menu-pomar.js','arvore_pomar_aprovada.png','amigo-peregrino.webp','amigo-peregrino-icone.webp','caminhada-icon.svg','dados-plantas.js','estatisticas.js','manifest-pomar.webmanifest'].map(p=>new URL(p,self.registration.scope).href);const urls=['dicas-do-peregrino.html','sementes-de-reflexao.html','diario-do-peregrino.html','resumo-emergencia.html','portal-offline.html','visitor-essentials.html','modo-caminhada.html','boas-praticas-acolhimento.html','peregrino-icon.svg','idiomas.js','index.html','catalogo.html','croqui-digital.html','pomar-no-caminho.html','sintonia-do-peregrino.html'].map(p=>new URL(p,self.registration.scope).href);self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(async c=>{await c.addAll(urls.filter(p=>!/(catalogo|croqui-digital|pomar-no-caminho|sintonia-do-peregrino)\.html$/.test(p)));await Promise.allSettled(urls.filter(p=>/(catalogo|croqui-digital|pomar-no-caminho|sintonia-do-peregrino)\.html$/.test(p)).map(p=>c.add(p)));await Promise.allSettled(assets.map(p=>c.add(p)))}).then(()=>self.skipWaiting())));self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('peregrino-guia-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));self.addEventListener('fetch',e=>{const u=new URL(e.request.url);const home=new URL('index.html',self.registration.scope).href;const key=u.pathname===new URL(self.registration.scope).pathname?home:urls.filter(p=>p.endsWith('.html')).find(p=>new URL(p).pathname===u.pathname);const asset=[...assets,new URL('idiomas.js',self.registration.scope).href].find(p=>new URL(p).pathname===u.pathname);if(e.request.method==='GET'&&u.origin===self.location.origin&&asset){e.respondWith(caches.open(CACHE).then(async c=>{try{const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),3500);let r;try{r=await fetch(e.request,{signal:controller.signal,cache:'no-cache'})}finally{clearTimeout(timer)}if(r.ok){await c.put(asset,r.clone());return r}}catch{}return await c.match(asset)||Response.error()}));return}if(e.request.method!=='GET'||e.request.mode!=='navigate'||u.origin!==self.location.origin||!key)return;e.respondWith((async()=>{const cache=await caches.open(CACHE);try{const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),4500);let r;try{r=await fetch(e.request,{signal:controller.signal,cache:'no-cache'})}finally{clearTimeout(timer)}if(r.ok){await cache.put(key,r.clone());return r}return await cache.match(key)||r}catch(err){return await cache.match(key)||new Response('Conteúdo indisponível. Abra com internet antes de sair.',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}})}})())});
+/* Atualizar o identificador a cada alteração dos arquivos essenciais.
+ * A instalação é atômica: qualquer falha impede a ativação da nova versão.
+ * Não apagar o cache anterior até confirmar todos os itens da nova versão.
+ */
+const CACHE = 'peregrino-guia-v24';
+const REQUIRED = [
+  "index.html",
+  "portal-offline.html",
+  "resumo-emergencia.html",
+  "modo-caminhada.html",
+  "dicas-do-peregrino.html",
+  "diario-do-peregrino.html",
+  "sementes-de-reflexao.html",
+  "visitor-essentials.html",
+  "boas-praticas-acolhimento.html",
+  "catalogo.html",
+  "croqui-digital.html",
+  "ficha-individual.html",
+  "pomar-no-caminho.html",
+  "sintonia-do-peregrino.html",
+  "menu-pomar.js",
+  "dados-plantas.js",
+  "idiomas.js",
+  "estatisticas.js",
+  "offline-pomar.js",
+  "arvore_pomar_aprovada.png",
+  "amigo-peregrino.webp",
+  "amigo-peregrino-icone.webp",
+  "peregrino-icon.svg",
+  "caminhada-icon.svg",
+  "manifest-pomar.webmanifest",
+  "manifest-caminhada.webmanifest",
+  "manifest-peregrino.json",
+  "nova foto aerea.jpeg"
+].map(p=>new URL(p,self.registration.scope).href);
+const REQUIRED_SET = new Set(REQUIRED);
+async function inspect(cache) {
+  const results = await Promise.all(REQUIRED.map(async key=>{
+    const response=await cache.match(key);
+    return response && response.ok;
+  }));
+  return {version:CACHE,total:REQUIRED.length,present:results.filter(Boolean).length,complete:results.every(Boolean)};
+}
+self.addEventListener('install', event=>{
+  event.waitUntil((async()=>{
+    const cache=await caches.open(CACHE);
+    try {
+      await cache.addAll(REQUIRED.map(url=>new Request(url,{cache:'reload'})));
+      if(!(await inspect(cache)).complete) throw new Error('Cache incompleto');
+    } catch(error) {
+      await caches.delete(CACHE);
+      throw error;
+    }
+    await self.skipWaiting();
+  })());
+});
+self.addEventListener('activate', event=>{
+  event.waitUntil((async()=>{
+    const current=await caches.open(CACHE);
+    if((await inspect(current)).complete) {
+      // Conservar uma versão anterior para recuperação, sem misturar seus arquivos com a versão ativa.
+      const previous=(await caches.keys()).filter(k=>/^peregrino-guia-v\d+$/.test(k)&&k!==CACHE).sort((a,b)=>Number(b.split('v').pop())-Number(a.split('v').pop()));
+      await Promise.all(previous.slice(1).map(k=>caches.delete(k)));
+    }
+    await self.clients.claim();
+  })());
+});
+self.addEventListener('message', event=>{
+  if(event.data?.type!=='POMAR_OFFLINE_STATUS'||!event.ports[0])return;
+  event.waitUntil((async()=>{
+    try{event.ports[0].postMessage(await inspect(await caches.open(CACHE)))}
+    catch{event.ports[0].postMessage({version:CACHE,total:REQUIRED.length,present:0,complete:false})}
+  })());
+});
+self.addEventListener('fetch',event=>{
+  const request=event.request;
+  if(request.method!=='GET')return;
+  const url=new URL(request.url);
+  const scope=new URL(self.registration.scope);
+  if(url.origin!==scope.origin||!url.pathname.startsWith(scope.pathname))return;
+  // Os parâmetros da ficha e da versão de scripts não mudam o arquivo estático.
+  const canonical=url.pathname===scope.pathname?new URL('index.html',scope).href:new URL(url.pathname,url.origin).href;
+  if(!REQUIRED_SET.has(canonical))return;
+  event.respondWith((async()=>{
+    const cache=await caches.open(CACHE);
+    const controller=new AbortController();
+    const timer=setTimeout(()=>controller.abort(),request.mode==='navigate'?4500:3500);
+    try {
+      const response=await fetch(request,{signal:controller.signal,cache:'no-cache'});
+      if(response.ok){
+        try{await cache.put(canonical,response.clone())}catch{/* acesso online ainda funciona se o armazenamento estiver cheio */}
+        return response;
+      }
+      return await cache.match(canonical)||response;
+    } catch {
+      const stored=await cache.match(canonical);
+      if(stored)return stored;
+      if(request.mode==='navigate')return new Response('Conteúdo indisponível offline. Abra com internet antes de sair.',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}});
+      return Response.error();
+    } finally{clearTimeout(timer)}
+  })());
+});

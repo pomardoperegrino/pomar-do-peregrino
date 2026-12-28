@@ -42,3 +42,12 @@ Se o botão de salvar não aparecer ou houver restrições de acesso, confira as
 - Conferir rotas, alertas, contatos de emergência e links com fontes responsáveis; indicar data de revisão e limitações. Suspender informação potencialmente perigosa ou de origem incerta até validação.
 - Manter canal de contato para correções, pedidos relativos a direitos e privacidade; avaliar prontamente solicitações e registrar providências. Revisar alterações de terceiros e encaminhar questões jurídicas relevantes para profissional habilitado.
 - Auditoria periódica: registrar pendências, prioridade, evidência, responsável e resolução. A gratuidade e os avisos editoriais não eliminam obrigações legais nem garantem ausência de litígios.
+
+
+## Atualizações do modo offline (28/12/2026)
+
+- A cada mudança de arquivos essenciais, atualizar a versão de `sw-peregrino.js` e manter o inventário REQUIRED coerente com os arquivos publicados. A instalação só ativa a nova versão se todos os recursos essenciais forem armazenados com sucesso.
+- Conferir o status no portal offline, testar a página inicial, o SOS, o Modo Caminhada, o diário e as fichas textuais em modo avião; verificar ainda a atualização em uma instalação anterior. Não apagar dados locais do usuário. As imagens externas, a geração de QR codes a partir de bibliotecas externas, os mapas, as previsões e as mensagens podem exigir internet. O armazenamento pode ser removido pelo sistema; não prometer disponibilidade integral.
+- Manter o mesmo versionamento de menu em todas as páginas que o utilizam. Testar o SOS interno do Amigo do Peregrino, foco de retorno no celular e teclado, contraste e ampliação de 200%.
+- Quando a identificação botânica for pendente, destacar que referências de comestibilidade não autorizam o consumo de qualquer parte da muda. Documentar a confirmação por profissional habilitado.
+- Confirmar a coleta de e-mail e os requisitos de autenticação do formulário antes de anunciar anonimato. Verificar as condições e valores vigentes das acolhidas, especialmente a cada mudança de ano.
